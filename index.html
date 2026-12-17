@@ -1,0 +1,772 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Lava Camp — Прокат и сервис горных лыж и сноубордов, горнолыжные туры в Смоленске</title>
+  <meta name="description" content="Lava Camp в Смоленске на ул. Николаева, 11. Прокат и сервис горных лыж и сноубордов, нанесение парафина, заточка кантов, обучение с инструктором и горнолыжные туры. Ежедневно 10:00–22:00 по записи.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300..600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Mercury Navigation -->
+  <header class="site-nav" id="siteNav">
+    <a href="#top" class="nav-brand" aria-label="Lava Camp — На главную">
+      <svg class="nav-mark" width="26" height="26" viewBox="0 0 28 28" fill="none" aria-hidden="true">
+        <path d="M3 21L10.5 7.5L15.5 16L19 11L25 21H3Z" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/>
+        <path d="M8.2 12.2L10.5 14L12.8 11.8" stroke="currentColor" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" opacity="0.75"/>
+      </svg>
+      <span>LAVA CAMP</span>
+    </a>
+
+    <nav class="nav-links" aria-label="Основная навигация">
+      <a href="#programs" class="nav-link">Направления</a>
+      <a href="#services" class="nav-link">Сервис и туры</a>
+      <a href="#pricing" class="nav-link">Цены</a>
+      <a href="#faq" class="nav-link">Вопросы</a>
+    </nav>
+
+    <div class="nav-actions">
+      <a href="tel:+79203304353" class="nav-phone">+7 (920) 330-43-53</a>
+      <button type="button" class="btn btn--primary" data-open-booking>Забронировать</button>
+      <button type="button" class="nav-burger" id="navBurger" aria-label="Открыть меню" aria-expanded="false">
+        <span></span>
+        <span></span>
+      </button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu" aria-hidden="true">
+    <nav class="mobile-menu-list" aria-label="Мобильное меню">
+      <a href="#programs" class="mobile-menu-link">Направления</a>
+      <a href="#services" class="mobile-menu-link">Сервис и туры</a>
+      <a href="#pricing" class="mobile-menu-link">Цены</a>
+      <a href="#faq" class="mobile-menu-link">Вопросы</a>
+    </nav>
+    <div class="mobile-menu-meta">
+      <span>Смоленск, ул. Николаева, 11 · 10:00–22:00 по записи</span>
+      <a href="tel:+79203304353">+7 (920) 330-43-53</a>
+    </div>
+  </div>
+
+  <main id="top">
+    <!-- Section 1: Atmospheric Opening (Dark #171721) -->
+    <section class="hero" data-nav-theme="dark" aria-label="Главный экран">
+      <div class="hero-bg" aria-hidden="true">
+        <img src="assets/hero.jpg" alt="" class="hero-img" fetchpriority="high">
+        <div class="hero-veil"></div>
+      </div>
+
+      <div class="narrative hero-content">
+        <div class="centered-copy">
+          <h1 class="t-display split-heading">Снаряжение и туры, с которыми склон покоряется сразу</h1>
+          <p class="t-lead hero-lead">Прокат и сервис горных лыж и сноубордов, обучение с инструктором и горнолыжные туры из Смоленска.</p>
+
+          <div class="hero-actions">
+            <form class="hero-capsule" id="heroQuickForm">
+              <label for="heroQuickInput" class="sr-only" style="position:absolute;width:1px;height:1px;overflow:hidden;">Желаемый комплект, сервис или тур</label>
+              <input type="text" id="heroQuickInput" class="hero-capsule-input" placeholder="Запрос: сноуборд, лыжи, парафин, Силичи…">
+              <button type="submit" class="btn btn--primary">Забронировать</button>
+            </form>
+            <a href="#pricing" class="btn btn--glass">Смотреть цены</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="hero-foot">
+        <div class="hero-disclosure">
+          <span><strong>ул. Николаева, 11</strong> · Смоленск</span>
+          <span>Ежедневно <strong>10:00–22:00</strong> по записи</span>
+          <span>Рейтинг <strong>5.0</strong> · центр экстрима и туризма</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 2: Immersive Tabbed Program Explorer (Dark #171721) -->
+    <section class="section-dark" id="programs" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="showcase-split">
+          <div class="reveal">
+            <h2 class="t-compact tab-heading split-heading">Прокат, сервис и туры Lava Camp</h2>
+
+            <div class="mercury-tabs" role="tablist" aria-label="Направления центра">
+              <button type="button" class="mercury-tab is-active" role="tab" aria-selected="true" data-tab="rental">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>Прокат горных лыж и сноубордов</span>
+                <span class="mercury-tab-desc">Полный комплект (доска или лыжи, крепления, ботинки) топовых брендов. Свежий скользяк, заточенные канты и точная подгонка под ваш рост и уровень.</span>
+              </button>
+
+              <button type="button" class="mercury-tab" role="tab" aria-selected="false" data-tab="service">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>Сервис и ремонт инвентаря</span>
+                <span class="mercury-tab-desc">Нанесение парафина, заточка кантов, ремонт глубоких царапин и расслоений, установка и настройка креплений в мастерской на Николаева, 11.</span>
+              </button>
+
+              <button type="button" class="mercury-tab" role="tab" aria-selected="false" data-tab="tours">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>Горнолыжные туры и трансферы</span>
+                <span class="mercury-tab-desc">Комфортные выезды в ГСК «Силичи» и «Логойск» на чёрном Mercedes-Benz Sprinter, а также авторские туры в Хибины, на Алтай, Байкал и в Дагестан.</span>
+              </button>
+
+              <button type="button" class="mercury-tab" role="tab" aria-selected="false" data-tab="school">
+                <span class="mercury-tab-title"><span class="mercury-tab-dot"></span>Обучение и всесезонный актив</span>
+                <span class="mercury-tab-desc">Индивидуальные и сплит-тренировки на склоне (снаряжение включено), подарочные сертификаты, сап-туры, фэтбайки и стрельба из лука.</span>
+              </button>
+            </div>
+
+            <button type="button" class="tab-action-link" data-open-booking>
+              Подобрать комплект <span aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div class="program-panel reveal" id="programPanel" aria-live="polite">
+            <div class="panel-nav">
+              <span class="panel-nav-item is-active" id="panelTabLabel">Прокат</span>
+              <span class="panel-nav-item">Николаева, 11 · 10:00–22:00</span>
+              <span class="panel-nav-item">По записи</span>
+            </div>
+
+            <div class="panel-kpis">
+              <div>
+                <div class="panel-kpi-label" id="panelKpi1Label">Стоимость от</div>
+                <div class="panel-kpi-value" id="panelKpi1Val">1 000 ₽</div>
+              </div>
+              <div>
+                <div class="panel-kpi-label" id="panelKpi2Label">Выходные (Пт–Вс)</div>
+                <div class="panel-kpi-value panel-kpi-value--sm" id="panelKpi2Val">2 100 ₽</div>
+              </div>
+              <div>
+                <div class="panel-kpi-label" id="panelKpi3Label">Комплектация</div>
+                <div class="panel-kpi-value panel-kpi-value--sm" id="panelKpi3Val">Всё в сборе</div>
+              </div>
+            </div>
+
+            <div class="panel-list-head">
+              <span>Услуга / формат</span>
+              <span>Стоимость</span>
+            </div>
+
+            <div class="panel-rows" id="panelRows">
+              <!-- Populated dynamically by app.js -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 3: Studio Proof Highlights & Wide Editorial Testimonial (Dark #171721) -->
+    <section class="section-dark section-dark--tight" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="highlights-strip reveal">
+          <span>ул. Николаева, 11</span>
+          <span>Рейтинг 5.0 на Картах и 2ГИС</span>
+          <span>Инвентарь с полным ТО</span>
+          <span>Трансферы Mercedes Sprinter</span>
+          <span>1 868+ участников ВКонтакте</span>
+        </div>
+
+        <article class="portrait-testimonial reveal">
+          <img src="assets/featured-story.jpg" alt="Райдеры Lava Camp на горном склоне перед спуском" class="portrait-testimonial-img" loading="lazy">
+          <div class="portrait-testimonial-veil" aria-hidden="true"></div>
+          <div class="portrait-testimonial-body">
+            <span class="portrait-tag">Стандарт подготовки Lava Camp</span>
+            <div>
+              <p class="portrait-quote">«У нас нет „уставшего“ инвентаря — только подготовленное, проверенное и готовое к скорости снаряжение. Идеальные канты, свежий скользяк и ботинки с точной посадкой перед каждым вашим выездом».</p>
+              <div class="portrait-author">Команда Lava Camp</div>
+              <div class="portrait-role">Центр экстрима и туризма · Смоленск, ул. Николаева, 11</div>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Section 4: Pale Lavender Editorial Chapter — Ruled 2-Col Capability Grid -->
+    <section class="section-light" id="services" data-nav-theme="light">
+      <div class="narrative">
+        <div class="ruled-header reveal">
+          <h2 class="t-chapter split-heading">Четыре направления зимнего сезона</h2>
+        </div>
+
+        <div class="capability-grid">
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/card-1.jpg" alt="Подготовленные горные лыжи Atomic и ботинки Head в прокате Lava Camp" loading="lazy">
+              <span class="stage-pill">от 1 000 ₽ / сутки</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Прокат комплектов лыж и сноубордов</h3>
+            <p class="t-body capability-copy">Подбор по росту, весу и стилю катания: доски, горные лыжи и ботинки с комфортной посадкой. Тариф «Все выходные» — 2 100 ₽.</p>
+          </article>
+
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/card-2.jpg" alt="Мастер Lava Camp настраивает горнолыжные крепления в мастерской" loading="lazy">
+              <span class="stage-pill">Николаева, 11</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Установка и настройка креплений</h3>
+            <p class="t-body capability-copy">Точная регулировка срабатывания под вес и ботинок, перестановка углов на сноуборде и бесплатная консультация перед выездом.</p>
+          </article>
+
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/card-3.jpg" alt="Нанесение парафина и подготовка скользящей поверхности сноуборда и лыж" loading="lazy">
+              <span class="stage-pill">от 100 ₽ · ТО от 1 000 ₽</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Парафин, канты и ремонт скользяка</h3>
+            <p class="t-body capability-copy">Горячее нанесение парафина, заточка кантов под нужный градус, заливка глубоких царапин и восстановление расслоений.</p>
+          </article>
+
+          <article class="capability-card reveal">
+            <div class="capability-stage">
+              <img src="assets/card-4.jpg" alt="Трансфер Lava Camp на горнолыжный курорт на Mercedes-Benz Sprinter" loading="lazy">
+              <span class="stage-pill">Силичи · Хибины · Алтай</span>
+            </div>
+            <h3 class="t-body-heading capability-title">Горнолыжные туры и трансферы</h3>
+            <p class="t-body capability-copy">Регулярные выезды в «Силичи» на чёрном Mercedes-Benz Sprinter (08:00–19:00) и многодневные авторские туры по России.</p>
+          </article>
+        </div>
+
+        <!-- Section 5A: Alternating 496x620 Portrait — Custom Gear Setup -->
+        <div class="alternating-block">
+          <div class="portrait-stage reveal">
+            <img src="assets/highlight-portrait.jpg" alt="Индивидуально подготовленные горные лыжи с креплениями в Lava Camp" loading="lazy">
+          </div>
+
+          <div class="alternating-text reveal">
+            <h3 class="t-heading split-heading">Снаряжение, настроенное под ваш стиль катания</h3>
+            <p class="t-body">Перед выдачей комплекта мы проверяем состояние скользящей поверхности, заточку кантов и выставляем крепления под ваши ботинки и уровень — от первых спусков на учебном склоне до уверенного карвинга.</p>
+
+            <ul class="arrow-points">
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Бронь комплекта заранее к удобному времени на ул. Николаева, 11</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Тариф «Все выходные» с вечера пятницы до вечера воскресенья — 2 100 ₽</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Обучение с инструктором: 2 500 ₽/час, оборудование включено</span></li>
+            </ul>
+
+            <div class="alternating-cta">
+              <button type="button" class="btn btn--primary" data-open-booking data-service="Прокат комплекта: сноуборд / горные лыжи" data-format="На 1 день">Подобрать комплект</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 5B: Alternating 496x620 — Mercury Luminous Conceptual Object -->
+        <div class="alternating-block">
+          <div class="alternating-text reveal">
+            <h3 class="t-heading split-heading">Ски-сервис и выезды без лишних забот</h3>
+            <p class="t-body">Привезите свои лыжи или сноуборд в мастерскую на ул. Николаева, 11 перед поездкой в горы — проведём диагностику, заточим канты и нанесём парафин. А если хотите поехать компанией, подберём место в ближайшем трансфере или туре.</p>
+
+            <ul class="arrow-points">
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Работаем ежедневно 10:00–22:00 по предварительному звонку или сообщению</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Возможна выдача снаряжения к раннему утреннему выезду по договорённости</span></li>
+              <li class="arrow-point"><span aria-hidden="true">→</span><span>Подарочные сертификаты на прокат, обучение и экстремальные активности</span></li>
+            </ul>
+
+            <div class="alternating-cta">
+              <button type="button" class="btn btn--secondary-light" data-open-booking data-service="Комплексный сервис лыж / сноуборда" data-format="На 1 день">Записаться на сервис <span aria-hidden="true">→</span></button>
+            </div>
+          </div>
+
+          <div class="luminous-stage reveal" aria-label="Схема подготовки к катанию в Lava Camp">
+            <svg class="luminous-svg" viewBox="0 0 496 620" fill="none" aria-hidden="true">
+              <defs>
+                <radialGradient id="lavaGlow" cx="50%" cy="46%" r="48%">
+                  <stop offset="0%" stop-color="#8eb8ff" stop-opacity="0.22"/>
+                  <stop offset="55%" stop-color="#5266eb" stop-opacity="0.1"/>
+                  <stop offset="100%" stop-color="#171721" stop-opacity="0"/>
+                </radialGradient>
+                <filter id="softHalo" x="-20%" y="-20%" width="140%" height="140%">
+                  <feGaussianBlur stdDeviation="12"/>
+                </filter>
+              </defs>
+              <rect width="496" height="620" fill="url(#lavaGlow)"/>
+              <g filter="url(#softHalo)" opacity="0.55">
+                <ellipse cx="248" cy="285" rx="140" ry="185" stroke="#c3d2ff" stroke-width="2" transform="rotate(-18 248 285)"/>
+                <ellipse cx="248" cy="285" rx="115" ry="165" stroke="#ededf3" stroke-width="1.5" transform="rotate(24 248 285)"/>
+              </g>
+              <ellipse cx="248" cy="285" rx="140" ry="185" stroke="#ededf3" stroke-opacity="0.24" stroke-width="1" transform="rotate(-18 248 285)"/>
+              <ellipse cx="248" cy="285" rx="115" ry="165" stroke="#ededf3" stroke-opacity="0.32" stroke-width="1" transform="rotate(24 248 285)"/>
+              <ellipse cx="248" cy="285" rx="76" ry="118" stroke="#ededf3" stroke-opacity="0.2" stroke-width="1" transform="rotate(-4 248 285)"/>
+              <circle cx="248" cy="285" r="46" stroke="#ededf3" stroke-opacity="0.28" stroke-width="1"/>
+              <circle cx="152" cy="196" r="4" fill="#ededf3"/>
+              <circle cx="348" cy="242" r="5" fill="#9fb0ff"/>
+              <circle cx="248" cy="285" r="6" fill="#ededf3"/>
+            </svg>
+
+            <div class="luminous-top">
+              <span>Цикл Lava Camp</span>
+              <span>Смоленск · Николаева, 11</span>
+            </div>
+
+            <div class="luminous-pills">
+              <span class="luminous-chip">01 · Бронь комплекта или диагностика в мессенджере</span>
+              <span class="luminous-chip">02 · Подгонка креплений, парафин и заточка кантов</span>
+              <span class="luminous-chip">03 · Выезд на склон, тренировка или тур в горы</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Section 6: Centered Customer Quote Pause (no card chrome) -->
+        <div class="quote-pause reveal">
+          <blockquote class="t-quote">«Посетители на Яндекс Картах и 2ГИС отмечают большой выбор ухоженного снаряжения, грамотный подбор ботинок, качественное обслуживание скользяка и удобный пункт проката в центре Смоленска»</blockquote>
+          <div class="quote-pause-author">Оценка 5.0 · Яндекс Карты и 2ГИС</div>
+          <div class="quote-pause-role">По отзывам клиентов центра Lava Camp</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 7: Unified White Pricing Comparison Panel (Pale #f7f6fd) -->
+    <section class="section-light section-light--compact" id="pricing" data-nav-theme="light">
+      <div class="narrative">
+        <div class="centered-copy pricing-intro reveal">
+          <h2 class="t-heading-lg split-heading">Тарифы на прокат, сервис и туры</h2>
+          <p class="t-body">Выберите категорию и нажмите на любую позицию, чтобы забронировать комплект, записаться в мастерскую или уточнить места в туре.</p>
+        </div>
+
+        <div class="pricing-shell reveal">
+          <div class="pricing-controls">
+            <div class="pricing-filter-pills" role="tablist" aria-label="Категории прайса">
+              <button type="button" class="filter-pill is-active" role="tab" aria-selected="true" data-filter="all">Все услуги</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="rental">Прокат</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="service">Сервис</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="school">Обучение</button>
+              <button type="button" class="filter-pill" role="tab" aria-selected="false" data-filter="tours">Туры и подарки</button>
+            </div>
+            <span class="pricing-note">Ежедневно 10:00–22:00 · бронь по звонку или сообщению</span>
+          </div>
+
+          <!-- Top 3 Highlighted Signature Offers -->
+          <div class="pricing-trio">
+            <article class="plan-col">
+              <div>
+                <h3 class="t-heading plan-name plan-name--accent">Прокат комплекта</h3>
+                <div class="t-quote plan-price">от 1 000 ₽</div>
+                <p class="plan-desc">Полный комплект: горные лыжи или сноуборд + крепления + ботинки под ваш размер.</p>
+                <ul class="plan-features">
+                  <li>• Будни — от 1 000 ₽ / сутки</li>
+                  <li>• Выходной день — 1 200 ₽ / день</li>
+                  <li>• «Все выходные» (Пт–Вс) — 2 100 ₽</li>
+                </ul>
+              </div>
+              <button type="button" class="btn btn--primary btn--full" data-open-booking data-service="Прокат комплекта: сноуборд / горные лыжи" data-format="На 1 день">Забронировать</button>
+            </article>
+
+            <article class="plan-col">
+              <div>
+                <h3 class="t-heading plan-name">Ски-сервис и ремонт</h3>
+                <div class="t-quote plan-price">от 1 000 ₽</div>
+                <p class="plan-desc">Подготовка, парафин, заточка кантов и настройка креплений в мастерской на Николаева, 11.</p>
+                <ul class="plan-features">
+                  <li>• Нанесение парафина и заточка кантов</li>
+                  <li>• Ремонт глубоких царапин и расслоений</li>
+                  <li>• Установка и настройка креплений</li>
+                </ul>
+              </div>
+              <button type="button" class="btn btn--secondary-light btn--full" data-open-booking data-service="Комплексный сервис лыж / сноуборда" data-format="На 1 день">Записаться на сервис</button>
+            </article>
+
+            <article class="plan-col">
+              <div>
+                <h3 class="t-heading plan-name">Обучение и туры</h3>
+                <div class="t-quote plan-price">от 2 500 ₽</div>
+                <p class="plan-desc">Занятия с инструктором на склоне и организованные выезды на горнолыжные курорты.</p>
+                <ul class="plan-features">
+                  <li>• Инструктор — 2 500 ₽ / час (инвентарь включён)</li>
+                  <li>• Трансфер в «Силичи» на Mercedes Sprinter</li>
+                  <li>• Туры: Хибины, Алтай, Дагестан, Байкал</li>
+                </ul>
+              </div>
+              <button type="button" class="btn btn--secondary-light btn--full" data-open-booking data-service="Трансфер в ГСК «Силичи» / «Логойск»" data-format="Тур / групповой выезд">Подобрать комплект</button>
+            </article>
+          </div>
+
+          <!-- Complete Interactive Ruled Price Catalog -->
+          <div class="price-catalog" id="priceCatalog">
+            <div class="catalog-row" data-category="rental" data-service="Прокат комплекта: сноуборд / горные лыжи" data-price="1 000–1 200 ₽ / сутки" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Прокат комплекта (сноуборд или горные лыжи + ботинки)</div>
+                <div class="catalog-meta">Будни — от 1 000 ₽ / сутки · выходной день — 1 200 ₽ · настройка креплений включена</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 1 000 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="rental" data-service="Тариф «Все выходные» (Пт вечер — Вс вечер)" data-price="2 100 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Тариф проката «Все выходные» (Пт–Вс)</div>
+                <div class="catalog-meta">С вечера пятницы до вечера воскресенья · удобно для поездок в «Силичи» и за город</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">2 100 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="rental" data-service="Отдельные позиции снаряжения (доска / лыжи / ботинки)" data-price="от 600–800 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Прокат отдельных позиций и доп. экипировки</div>
+                <div class="catalog-meta">Отдельная доска, лыжи, ботинки или экипировка · будни от 600 ₽, выходные от 800 ₽</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 600 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="service" data-service="Комплексный сервис лыж / сноуборда" data-price="от 1 000 ₽" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Комплексный сервис горных лыж и сноубордов</div>
+                <div class="catalog-meta">Полная подготовка к сезону: заточка кантов, горячий парафин и проверка скользяка</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 1 000 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="service" data-service="Нанесение парафина и заточка кантов" data-price="по объёму работ" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Нанесение парафина и заточка кантов</div>
+                <div class="catalog-meta">Горячая пропитка скользяка под температуру снега и выведение чёткого канта</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">в мастерской</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="service" data-service="Ремонт глубоких царапин и расслоений" data-price="от 100 ₽ (по оценке)" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Ремонт скользяка, глубоких царапин и расслоений</div>
+                <div class="catalog-meta">Заливка царапин, склейка расслоений, оценка повреждений на месте (мелкие работы от 100 ₽)</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">от 100 ₽</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="service" data-service="Установка и настройка креплений" data-price="по запросу" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Установка и настройка креплений на лыжи и сноуборд</div>
+                <div class="catalog-meta">Монтаж, выставление углов стойки, настройка DIN под вес и ботинок, бесплатная консультация</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">Николаева, 11</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="school" data-service="Обучение с инструктором (горные лыжи / сноуборд)" data-price="2 500 ₽ / час" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Индивидуальное обучение с инструктором</div>
+                <div class="catalog-meta">Горные лыжи или сноуборд · оборудование входит в стоимость · склон на Исаковского и др.</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">2 500 ₽ / час</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="school" data-service="Сплит-тренировка или групповое занятие (2 часа)" data-price="по расписанию" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Сплит-тренировки и 2-часовые занятия на склоне</div>
+                <div class="catalog-meta">Доманичи или склон на Исаковского · постановка техники и уверенный контроль скорости</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">по записи</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="tours" data-service="Трансфер в ГСК «Силичи» / «Логойск»" data-price="по дате выезда" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Трансфер в ГСК «Силичи» и «Логойск»</div>
+                <div class="catalog-meta">Чёрный Mercedes-Benz Sprinter · выезд из Смоленска в 08:00, обратно со склона в 19:00</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">1 день на склоне</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="tours" data-service="Авторский горнолыжный / активный тур" data-price="по программе" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Авторские туры по России и Беларуси</div>
+                <div class="catalog-meta">Хибины, Дагестан, Териберка, Алтай, Байкал, Сахалин · небанальные маршруты и своя компания</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">по маршруту</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="tours" data-service="Прокат туристического и летнего снаряжения" data-price="по запросу" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Фэтбайки, SUP-борды, палатки и стрельба из лука</div>
+                <div class="catalog-meta">Всесезонный прокат, сап-туры, велосипеды, туристическое снаряжение и спортивные корпоративы</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">круглый год</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+
+            <div class="catalog-row" data-category="tours" data-service="Подарочный сертификат Lava Camp" data-price="на любую услугу" role="button" tabindex="0">
+              <div class="catalog-left">
+                <div class="catalog-title">Подарочный сертификат Lava Camp</div>
+                <div class="catalog-meta">На прокат комплекта, обучение с инструктором, сервис или любую активность центра</div>
+              </div>
+              <div class="catalog-right">
+                <span class="catalog-price">в подарок</span>
+                <span class="catalog-cta">Выбрать →</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 8: Dark Quantified Assurance Strip (#171721) -->
+    <section class="section-dark" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="centered-copy reveal">
+          <h2 class="t-heading-lg split-heading">Lava Camp в фактах</h2>
+        </div>
+
+        <div class="proof-strip">
+          <div class="proof-cell reveal">
+            <div class="t-stat">5.0</div>
+            <div class="proof-label">рейтинг на Картах и 2ГИС</div>
+          </div>
+          <div class="proof-cell reveal">
+            <div class="t-stat">1 868+</div>
+            <div class="proof-label">участников сообщества ВКонтакте</div>
+          </div>
+          <div class="proof-cell reveal">
+            <div class="t-stat">2 100 ₽</div>
+            <div class="proof-label">тариф проката на все выходные</div>
+          </div>
+          <div class="proof-cell reveal">
+            <div class="t-stat">10–22</div>
+            <div class="proof-label">часы работы по записи ежедневно</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 9: FAQ Objection Handling (Pale #f7f6fd) -->
+    <section class="section-light section-light--compact" id="faq" data-nav-theme="light">
+      <div class="narrative">
+        <div class="centered-copy reveal">
+          <h2 class="t-heading-lg split-heading">Частые вопросы перед прокатом и выездом</h2>
+        </div>
+
+        <div class="faq-wrap reveal">
+          <div class="faq-item is-open">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="true">
+              <span>Что входит в комплект проката и как подобрать размер?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              В стандартный комплект входят горные лыжи или сноуборд с установленными креплениями и ботинки. При бронировании уточняем ваш рост, вес, размер ноги и уровень катания, чтобы заранее подготовить и отрегулировать комплект.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="false">
+              <span>Как работает центр и можно ли забрать инвентарь на выходные?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              Мы находимся по адресу г. Смоленск, ул. Николаева, 11 (вход напротив бара Harat's) и работаем ежедневно с 10:00 до 22:00 по предварительному звонку +7 (920) 330-43-53 или сообщению в ВК / Telegram. Для уикенд-поездок действует тариф «Все выходные» с вечера пятницы до вечера воскресенья за 2 100 ₽.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="false">
+              <span>Какие работы выполняет мастерская ски-сервиса?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              В сервисе Lava Camp выполняем нанесение парафина, заточку кантов, ремонт глубоких царапин и расслоений, установку и точную настройку креплений, а также бесплатно консультируем по выбору и уходу за снаряжением.
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-btn t-body-heading" aria-expanded="false">
+              <span>Как записаться на обучение с инструктором или в тур?</span>
+              <svg class="faq-chevron" width="18" height="18" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+                <path d="M6 9L12 15L18 9" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/>
+              </svg>
+            </button>
+            <div class="faq-answer t-body">
+              Напишите нам в ВКонтакте или Telegram или позвоните заранее. На индивидуальном занятии с инструктором (2 500 ₽ / час) оборудование уже входит в стоимость, а места в трансферах в «Силичи» на Mercedes-Benz Sprinter и в авторских турах бронируются по мере набора группы.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Section 10: Closing Invitation & Two Dark Choice Cards (#171721) -->
+    <section class="closing-section" data-nav-theme="dark">
+      <div class="narrative">
+        <div class="centered-copy reveal">
+          <h2 class="t-heading-lg split-heading">Забронируйте снаряжение, сервис или место в туре</h2>
+          <div class="closing-actions">
+            <button type="button" class="btn btn--primary" data-open-booking>Забронировать</button>
+            <a href="https://vk.me/lava_camp" target="_blank" rel="noopener noreferrer" class="btn btn--secondary-dark">Написать ВКонтакте →</a>
+          </div>
+        </div>
+
+        <div class="closing-cards">
+          <article class="dark-card reveal">
+            <div>
+              <h3 class="t-heading">Подобрать комплект или записаться на сервис</h3>
+              <p class="t-body">Подготовим горные лыжи или сноуборд под ваш рост и уровень, либо приведём в порядок ваше снаряжение на ул. Николаева, 11.</p>
+            </div>
+            <div>
+              <button type="button" class="btn btn--secondary-dark" data-open-booking data-service="Комплексный сервис лыж / сноуборда" data-format="На 1 день">Записаться на сервис →</button>
+            </div>
+          </article>
+
+          <article class="dark-card reveal">
+            <div>
+              <h3 class="t-heading">Горнолыжные туры, обучение и сертификаты</h3>
+              <p class="t-body">Выезды в «Силичи» на Mercedes-Benz Sprinter, тренировки с инструктором, авторские туры по России и подарочные сертификаты.</p>
+            </div>
+            <div>
+              <button type="button" class="btn btn--secondary-dark" data-open-booking data-service="Трансфер в ГСК «Силичи» / «Логойск»" data-format="Тур / групповой выезд">Подобрать комплект →</button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Continuous Dark 4-Column Directory Footer -->
+  <footer class="site-footer" data-nav-theme="dark">
+    <div class="narrative">
+      <div class="footer-grid">
+        <div>
+          <div class="footer-col-title">Прокат и сервис</div>
+          <ul class="footer-list">
+            <li><a href="#pricing" class="footer-link" data-jump-filter="rental">Прокат лыж и сноубордов</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="rental">Тариф «Все выходные»</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="service">Парафин и заточка кантов</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="service">Установка креплений</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Туры и обучение</div>
+          <ul class="footer-list">
+            <li><a href="#pricing" class="footer-link" data-jump-filter="school">Занятия с инструктором</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="tours">Трансферы в «Силичи»</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="tours">Авторские туры</a></li>
+            <li><a href="#pricing" class="footer-link" data-jump-filter="tours">Подарочные сертификаты</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Центр</div>
+          <ul class="footer-list">
+            <li><a href="#programs" class="footer-link">Направления</a></li>
+            <li><a href="#services" class="footer-link">Сервис и туры</a></li>
+            <li><a href="#faq" class="footer-link">Частые вопросы</a></li>
+            <li><a href="https://vk.com/lava_camp" target="_blank" rel="noopener noreferrer" class="footer-link">Группа ВКонтакте</a></li>
+          </ul>
+        </div>
+
+        <div>
+          <div class="footer-col-title">Контакты</div>
+          <ul class="footer-list">
+            <li><a href="tel:+79203304353" class="footer-link">+7 (920) 330-43-53</a></li>
+            <li><a href="https://vk.com/lava_camp" target="_blank" rel="noopener noreferrer" class="footer-link">ВКонтакте</a></li>
+            <li><a href="https://vk.me/lava_camp" target="_blank" rel="noopener noreferrer" class="footer-link">Написать в ВК</a></li>
+            <li><a href="https://t.me/lava_camp" target="_blank" rel="noopener noreferrer" class="footer-link">Telegram</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-disclosure">
+        <div>© Lava Camp, 2026</div>
+        <div>
+          Центр развития экстремальных видов спорта и туризма «Lava Camp». Адрес: г. Смоленск, ул. Николаева, 11 (вход напротив бара Harat's). Работаем ежедневно с 10:00 до 22:00 по предварительному звонку или сообщению.
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Interactive Booking Modal -->
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="bookingModalTitle" aria-hidden="true">
+    <div class="modal-dialog">
+      <div class="modal-head">
+        <div>
+          <div class="modal-sub">Lava Camp · ул. Николаева, 11</div>
+          <h2 class="t-heading" id="bookingModalTitle">Бронь, сервис и туры</h2>
+        </div>
+        <button type="button" class="modal-close" id="bookingModalClose" aria-label="Закрыть окно">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" aria-hidden="true">
+            <path d="M6 6L18 18M18 6L6 18" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"/>
+          </svg>
+        </button>
+      </div>
+
+      <div class="modal-body">
+        <div>
+          <label for="bookingService" class="field-label">Комплект, сервис или тур</label>
+          <select id="bookingService" class="field-control">
+            <option value="Прокат комплекта: сноуборд / горные лыжи" data-price="от 1 000 ₽ / сутки">Прокат комплекта (лыжи или сноуборд + ботинки) — от 1 000 ₽</option>
+            <option value="Тариф «Все выходные» (Пт вечер — Вс вечер)" data-price="2 100 ₽">Тариф проката «Все выходные» (Пт–Вс) — 2 100 ₽</option>
+            <option value="Отдельные позиции снаряжения (доска / лыжи / ботинки)" data-price="от 600 ₽">Отдельные позиции снаряжения — от 600 ₽</option>
+            <option value="Комплексный сервис лыж / сноуборда" data-price="от 1 000 ₽">Комплексный сервис лыж / сноуборда — от 1 000 ₽</option>
+            <option value="Нанесение парафина и заточка кантов" data-price="в мастерской">Нанесение парафина и заточка кантов</option>
+            <option value="Ремонт глубоких царапин и расслоений" data-price="от 100 ₽">Ремонт глубоких царапин и расслоений — от 100 ₽</option>
+            <option value="Установка и настройка креплений" data-price="Николаева, 11">Установка и настройка креплений</option>
+            <option value="Обучение с инструктором (горные лыжи / сноуборд)" data-price="2 500 ₽ / час">Обучение с инструктором (снаряжение включено) — 2 500 ₽ / час</option>
+            <option value="Сплит-тренировка или групповое занятие (2 часа)" data-price="по расписанию">Сплит-тренировка / групповое занятие (2 часа)</option>
+            <option value="Трансфер в ГСК «Силичи» / «Логойск»" data-price="1 день на склоне">Трансфер в ГСК «Силичи» / «Логойск» (Mercedes Sprinter)</option>
+            <option value="Авторский горнолыжный / активный тур" data-price="по маршруту">Авторский тур (Хибины, Алтай, Дагестан, Байкал)</option>
+            <option value="Прокат туристического и летнего снаряжения" data-price="круглый год">Фэтбайки, SUP-борды, палатки и стрельба из лука</option>
+            <option value="Подарочный сертификат Lava Camp" data-price="на любую услугу">Подарочный сертификат Lava Camp</option>
+          </select>
+        </div>
+
+        <div>
+          <span class="field-label">Формат бронирования</span>
+          <div class="format-pills" role="radiogroup" aria-label="Формат бронирования">
+            <button type="button" class="format-pill is-active" data-format-opt="На 1 день">На 1 день</button>
+            <button type="button" class="format-pill" data-format-opt="На выходные / поездку">На выходные / поездку</button>
+            <button type="button" class="format-pill" data-format-opt="Тур / групповой выезд">Тур / групповой выезд</button>
+          </div>
+        </div>
+
+        <div class="modal-summary" id="modalSummary">
+          <strong id="summaryTitle">Прокат комплекта: сноуборд / горные лыжи</strong>
+          <span id="summaryDetails">На 1 день · от 1 000 ₽ / сутки · Ежедневно 10:00–22:00 по записи</span>
+        </div>
+
+        <div class="modal-actions">
+          <a href="https://vk.me/lava_camp" target="_blank" rel="noopener noreferrer" class="btn btn--primary btn--full">
+            Написать ВКонтакте
+          </a>
+          <a href="https://t.me/lava_camp" target="_blank" rel="noopener noreferrer" class="btn btn--secondary-dark btn--full">
+            Написать в Telegram
+          </a>
+          <a href="tel:+79203304353" class="btn btn--secondary-dark btn--full">
+            Позвонить +7 (920) 330-43-53
+          </a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <script src="app.js"></script>
+</body>
+</html>
